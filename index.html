@@ -1,0 +1,2166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>🇵🇰 14 August - Pakistan Independence Day</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<script>
+tailwind.config = {
+    theme: {
+        extend: {
+            colors: {
+                pk: {
+                    green: "#006233",
+                    dark: "#003a1f",
+                    darker: "#002a15",
+                    gold: "#D4AF37",
+                    lightgold: "#E8C84A",
+                    darkgold: "#B8960C"
+                }
+            },
+            fontFamily: {
+                inter: ["Inter", "sans-serif"],
+                playfair: ["Playfair Display", "serif"]
+            }
+        }
+    }
+}
+</script>
+
+<style>
+
+/* ==================================================
+   GLOBAL
+================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background: #003a1f;
+    overflow-x: hidden;
+}
+
+/* ==================================================
+   BACKGROUNDS
+================================================== */
+
+.bg-main {
+    background:
+        linear-gradient(
+            160deg,
+            #002a15 0%,
+            #004225 30%,
+            #006233 60%,
+            #004d2a 80%,
+            #002a15 100%
+        );
+}
+
+.bg-login {
+    background:
+        radial-gradient(
+            ellipse at 30% 20%,
+            #008040 0%,
+            transparent 50%
+        ),
+        radial-gradient(
+            ellipse at 70% 80%,
+            #006233 0%,
+            transparent 50%
+        ),
+        linear-gradient(
+            160deg,
+            #002a15,
+            #004225,
+            #003a1f
+        );
+}
+
+.stars {
+    background-image:
+        radial-gradient(
+            1.5px 1.5px at 10% 15%,
+            rgba(255,255,255,.4),
+            transparent
+        ),
+        radial-gradient(
+            1px 1px at 25% 45%,
+            rgba(255,255,255,.2),
+            transparent
+        ),
+        radial-gradient(
+            2px 2px at 50% 10%,
+            rgba(212,175,55,.3),
+            transparent
+        ),
+        radial-gradient(
+            1px 1px at 65% 55%,
+            rgba(255,255,255,.25),
+            transparent
+        ),
+        radial-gradient(
+            1.5px 1.5px at 80% 25%,
+            rgba(255,255,255,.3),
+            transparent
+        );
+
+    background-size: 250px 100px;
+
+    animation: twinkle 5s ease-in-out infinite alternate;
+}
+
+/* ==================================================
+   ANIMATIONS
+================================================== */
+
+@keyframes twinkle {
+    from {
+        opacity: .4;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes float {
+    0%,100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-18px);
+    }
+}
+
+@keyframes float2 {
+    0%,100% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    50% {
+        transform: translateY(-12px) rotate(5deg);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(.85);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes confettiFall {
+    0% {
+        transform:
+            translateY(0)
+            rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform:
+            translateY(100vh)
+            rotate(1080deg);
+        opacity: 0;
+    }
+}
+
+@keyframes particleFloat {
+    0% {
+        transform:
+            translateY(0)
+            scale(0);
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 1;
+        transform:
+            translateY(-10vh)
+            scale(1);
+    }
+
+    85% {
+        opacity: .8;
+    }
+
+    100% {
+        transform:
+            translateY(-105vh)
+            scale(.5);
+        opacity: 0;
+    }
+}
+
+@keyframes pulseGlow {
+    0%,100% {
+        box-shadow:
+            0 0 30px rgba(212,175,55,.3),
+            0 0 60px rgba(212,175,55,.1);
+    }
+
+    50% {
+        box-shadow:
+            0 0 50px rgba(212,175,55,.5),
+            0 0 100px rgba(212,175,55,.2);
+    }
+}
+
+@keyframes textShimmer {
+    0% {
+        background-position: 200% center;
+    }
+
+    100% {
+        background-position: -200% center;
+    }
+}
+
+@keyframes rotateSlow {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* ==================================================
+   TEXT
+================================================== */
+
+.shimmer-text {
+    background:
+        linear-gradient(
+            90deg,
+            #D4AF37 0%,
+            #fff 25%,
+            #D4AF37 50%,
+            #E8C84A 75%,
+            #D4AF37 100%
+        );
+
+    background-size: 200% auto;
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    background-clip: text;
+
+    animation:
+        textShimmer
+        4s linear infinite;
+}
+
+/* ==================================================
+   LOGIN CARD
+================================================== */
+
+.login-card {
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,.1),
+            rgba(255,255,255,.03)
+        );
+
+    backdrop-filter:
+        blur(30px)
+        saturate(1.5);
+
+    border:
+        1px solid
+        rgba(255,255,255,.12);
+
+    border-radius: 28px;
+
+    box-shadow:
+        0 30px 60px rgba(0,0,0,.4),
+        inset 0 1px 0 rgba(255,255,255,.1);
+
+    position: relative;
+    overflow: hidden;
+}
+
+.login-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: -50%;
+    left: -50%;
+
+    width: 200%;
+    height: 200%;
+
+    background:
+        conic-gradient(
+            from 0deg,
+            transparent,
+            rgba(212,175,55,.06),
+            transparent,
+            rgba(212,175,55,.04),
+            transparent
+        );
+
+    animation:
+        rotateSlow
+        12s linear infinite;
+
+    pointer-events: none;
+}
+
+/* ==================================================
+   LOGIN INPUT
+================================================== */
+
+.login-input {
+    background:
+        rgba(255,255,255,.06);
+
+    border:
+        1.5px solid
+        rgba(255,255,255,.12);
+
+    border-radius: 14px;
+
+    color: white;
+
+    padding:
+        16px 22px;
+
+    width: 100%;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 15px;
+
+    outline: none;
+
+    transition:
+        all .4s ease;
+}
+
+.login-input::placeholder {
+    color:
+        rgba(255,255,255,.35);
+}
+
+.login-input:focus {
+    border-color:
+        #D4AF37;
+
+    background:
+        rgba(212,175,55,.08);
+
+    box-shadow:
+        0 0 0 4px
+        rgba(212,175,55,.12),
+        0 8px 25px
+        rgba(0,0,0,.2);
+
+    transform:
+        translateY(-1px);
+}
+
+/* ==================================================
+   LOGIN BUTTON
+================================================== */
+
+.login-btn {
+    background:
+        linear-gradient(
+            135deg,
+            #E8C84A,
+            #D4AF37,
+            #B8960C
+        );
+
+    color:
+        #003a1f;
+
+    font-weight: 700;
+
+    padding:
+        16px 40px;
+
+    border: none;
+
+    border-radius:
+        14px;
+
+    cursor:
+        pointer;
+
+    font-size:
+        16px;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    transition:
+        all .4s ease;
+
+    width:
+        100%;
+
+    letter-spacing:
+        .3px;
+
+    text-transform:
+        uppercase;
+}
+
+.login-btn:hover {
+    transform:
+        translateY(-3px);
+
+    box-shadow:
+        0 12px 35px
+        rgba(212,175,55,.4);
+}
+
+.error-msg {
+    color:
+        #ff6b6b;
+
+    font-size:
+        13px;
+
+    text-align:
+        center;
+
+    margin-top:
+        10px;
+
+    display:
+        none;
+}
+
+.error-msg.show {
+    display:
+        block;
+
+    animation:
+        fadeIn .3s ease;
+}
+
+/* ==================================================
+   GOLD LINE
+================================================== */
+
+.gold-line {
+    width:
+        100px;
+
+    height:
+        3px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            #D4AF37,
+            #E8C84A,
+            #D4AF37,
+            transparent
+        );
+
+    margin:
+        0 auto;
+}
+
+/* ==================================================
+   GLASS CARD
+================================================== */
+
+.glass-card {
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,.09),
+            rgba(255,255,255,.02)
+        );
+
+    backdrop-filter:
+        blur(20px)
+        saturate(1.3);
+
+    border:
+        1px solid
+        rgba(255,255,255,.1);
+
+    border-radius:
+        24px;
+
+    box-shadow:
+        0 20px 50px
+        rgba(0,0,0,.25);
+
+    transition:
+        all .5s ease;
+
+    position:
+        relative;
+
+    overflow:
+        hidden;
+}
+
+.glass-card:hover {
+    border-color:
+        rgba(212,175,55,.2);
+
+    box-shadow:
+        0 30px 60px
+        rgba(0,0,0,.35);
+
+    transform:
+        translateY(-3px);
+}
+
+/* ==================================================
+   BADGES
+================================================== */
+
+.badge {
+    background:
+        rgba(255,255,255,.05);
+
+    border:
+        1px solid
+        rgba(255,255,255,.08);
+
+    padding:
+        10px 20px;
+
+    border-radius:
+        12px;
+
+    transition:
+        all .3s;
+}
+
+.badge:hover {
+    background:
+        rgba(212,175,55,.1);
+
+    border-color:
+        rgba(212,175,55,.25);
+
+    transform:
+        translateY(-2px);
+}
+
+/* ==================================================
+   VIDEO BUTTON
+================================================== */
+
+.video-btn-wrap {
+    position:
+        relative;
+
+    display:
+        inline-block;
+}
+
+.video-btn-ring {
+    position:
+        absolute;
+
+    inset:
+        -14px;
+
+    border-radius:
+        50%;
+
+    border:
+        2px solid
+        rgba(212,175,55,.25);
+
+    animation:
+        pulseGlow
+        2.5s ease-in-out infinite;
+}
+
+.video-btn-ring2 {
+    position:
+        absolute;
+
+    inset:
+        -28px;
+
+    border-radius:
+        50%;
+
+    border:
+        1px solid
+        rgba(212,175,55,.12);
+
+    animation:
+        pulseGlow
+        2.5s ease-in-out infinite;
+}
+
+.video-icon-btn {
+    width:
+        110px;
+
+    height:
+        110px;
+
+    border-radius:
+        50%;
+
+    background:
+        linear-gradient(
+            145deg,
+            #E8C84A,
+            #D4AF37,
+            #B8960C
+        );
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    cursor:
+        pointer;
+
+    transition:
+        all .4s ease;
+
+    border:
+        none;
+
+    position:
+        relative;
+
+    z-index:
+        2;
+
+    box-shadow:
+        0 10px 30px
+        rgba(212,175,55,.3);
+}
+
+.video-icon-btn:hover {
+    transform:
+        scale(1.12);
+
+    box-shadow:
+        0 15px 45px
+        rgba(212,175,55,.5);
+}
+
+.video-icon-btn.hide {
+    transform:
+        scale(0);
+
+    opacity:
+        0;
+
+    pointer-events:
+        none;
+}
+
+/* ==================================================
+   VIDEO WRAPPER
+================================================== */
+
+.video-wrapper {
+    max-height:
+        0;
+
+    opacity:
+        0;
+
+    overflow:
+        hidden;
+
+    transition:
+        max-height 1s ease,
+        opacity 1s ease;
+}
+
+.video-wrapper.show {
+    max-height:
+        1500px;
+
+    opacity:
+        1;
+}
+
+/* ==================================================
+   VIDEO BOX
+================================================== */
+
+.video-box {
+    background:
+        rgba(0,0,0,.5);
+
+    backdrop-filter:
+        blur(10px);
+
+    border:
+        1.5px solid
+        rgba(212,175,55,.25);
+
+    border-radius:
+        22px;
+
+    padding:
+        10px;
+
+    box-shadow:
+        0 25px 60px
+        rgba(0,0,0,.5);
+
+    position:
+        relative;
+
+    width:
+        100%;
+}
+
+/* ==================================================
+   FULL VIDEO
+   IMPORTANT: object-fit: contain
+   ================================================== */
+
+.real-video {
+    width:
+        100%;
+
+    height:
+        auto;
+
+    max-height:
+        80vh;
+
+    object-fit:
+        contain;
+
+    border-radius:
+        16px;
+
+    display:
+        block;
+
+    background:
+        #000;
+
+    margin:
+        0 auto;
+}
+
+/* ==================================================
+   VIDEO ACTION BUTTONS
+================================================== */
+
+.video-action-btn {
+    display:
+        inline-block;
+
+    padding:
+        14px 25px;
+
+    border-radius:
+        12px;
+
+    text-decoration:
+        none;
+
+    font-weight:
+        800;
+
+    transition:
+        all .3s;
+
+    margin:
+        8px 5px;
+
+    cursor:
+        pointer;
+
+    border:
+        none;
+}
+
+.watch-video-btn {
+    background:
+        linear-gradient(
+            135deg,
+            #E8C84A,
+            #D4AF37,
+            #B8960C
+        );
+
+    color:
+        #003a1f;
+}
+
+.pinterest-btn {
+    background:
+        rgba(255,255,255,.08);
+
+    border:
+        1px solid
+        rgba(255,255,255,.15);
+
+    color:
+        white;
+}
+
+.video-action-btn:hover {
+    transform:
+        translateY(-3px)
+        scale(1.03);
+
+    box-shadow:
+        0 10px 30px
+        rgba(212,175,55,.35);
+}
+
+.close-vbtn {
+    background:
+        rgba(255,255,255,.08);
+
+    border:
+        1px solid
+        rgba(255,255,255,.15);
+
+    color:
+        rgba(255,255,255,.7);
+
+    padding:
+        12px 32px;
+
+    border-radius:
+        12px;
+
+    cursor:
+        pointer;
+
+    font-size:
+        14px;
+
+    transition:
+        all .3s;
+}
+
+.close-vbtn:hover {
+    background:
+        rgba(255,70,70,.15);
+
+    color:
+        #ff6b6b;
+}
+
+/* ==================================================
+   PARTICLES
+================================================== */
+
+.particle {
+    position:
+        absolute;
+
+    border-radius:
+        50%;
+
+    pointer-events:
+        none;
+
+    animation:
+        particleFloat
+        linear infinite;
+}
+
+.confetti {
+    position:
+        fixed;
+
+    top:
+        -10px;
+
+    z-index:
+        999;
+
+    pointer-events:
+        none;
+
+    animation:
+        confettiFall
+        linear forwards;
+}
+
+/* ==================================================
+   NAVBAR
+================================================== */
+
+.topnav {
+    background:
+        rgba(0,42,21,.85);
+
+    backdrop-filter:
+        blur(20px);
+
+    border-bottom:
+        1px solid
+        rgba(255,255,255,.06);
+
+    box-shadow:
+        0 4px 20px
+        rgba(0,0,0,.3);
+}
+
+/* ==================================================
+   ORNAMENT
+================================================== */
+
+.ornament {
+    text-align:
+        center;
+
+    margin:
+        32px 0;
+
+    position:
+        relative;
+}
+
+.ornament::before,
+.ornament::after {
+    content:
+        "";
+
+    position:
+        absolute;
+
+    top:
+        50%;
+
+    width:
+        calc(50% - 50px);
+
+    height:
+        1px;
+
+    background:
+        rgba(212,175,55,.2);
+}
+
+.ornament::before {
+    right:
+        50%;
+}
+
+.ornament::after {
+    left:
+        50%;
+}
+
+.ornament-icon {
+    color:
+        #D4AF37;
+
+    opacity:
+        .5;
+
+    font-size:
+        12px;
+}
+
+/* ==================================================
+   SCROLLBAR
+================================================== */
+
+::-webkit-scrollbar {
+    width:
+        7px;
+}
+
+::-webkit-scrollbar-track {
+    background:
+        #002a15;
+}
+
+::-webkit-scrollbar-thumb {
+    background:
+        linear-gradient(
+            #D4AF37,
+            #B8960C
+        );
+
+    border-radius:
+        5px;
+}
+
+/* ==================================================
+   MOBILE VIDEO
+================================================== */
+
+@media (max-width: 640px) {
+
+    .video-box {
+        padding: 6px;
+        border-radius: 16px;
+    }
+
+    .real-video {
+        max-height: 70vh;
+        border-radius: 12px;
+    }
+
+    .video-action-btn {
+        display: block;
+        width: 90%;
+        margin: 10px auto;
+    }
+
+    .video-icon-btn {
+        width: 90px;
+        height: 90px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ==================================================
+     LOGIN PAGE
+================================================== -->
+
+<div
+    id="loginPage"
+    class="bg-login stars flex items-center justify-center p-4"
+    style="min-height:100vh; position:relative;"
+>
+
+    <div
+        id="particles"
+        class="absolute inset-0 overflow-hidden pointer-events-none">
+    </div>
+
+    <div
+        class="absolute top-8 right-8 opacity-5"
+        style="animation:float2 6s ease-in-out infinite;"
+    >
+        <div style="font-size:100px;">★</div>
+    </div>
+
+    <div
+        class="absolute bottom-8 left-8 opacity-5"
+        style="animation:float2 6s ease-in-out infinite;"
+    >
+        <div style="font-size:80px;">★</div>
+    </div>
+
+    <!-- LOGIN CARD -->
+
+    <div
+        class="login-card p-8 md:p-12 w-full max-w-md relative z-10"
+        style="animation:scaleIn .7s ease;"
+    >
+
+        <div
+            class="flex justify-center mb-7"
+            style="animation:float 3.5s ease-in-out infinite;"
+        >
+
+            <div
+                style="
+                    width:120px;
+                    height:120px;
+                    border-radius:50%;
+                    background:white;
+                    display:flex;
+                    align-items:center;
+                    justify-content:center;
+                    font-size:65px;
+                    box-shadow:0 10px 30px rgba(212,175,55,.25);
+                "
+            >
+                🇵🇰
+            </div>
+
+        </div>
+
+        <div class="text-center mb-2">
+
+            <h1
+                class="text-3xl md:text-4xl font-bold text-white mb-2 font-playfair"
+            >
+                Independence Day
+            </h1>
+
+            <p class="shimmer-text text-xl font-bold">
+                14 August 1947
+            </p>
+
+        </div>
+
+        <p
+            class="text-white/40 text-sm text-center mb-8 tracking-widest uppercase"
+        >
+            Pakistan Zindabad
+        </p>
+
+        <div class="gold-line mb-8"></div>
+
+        <!-- LOGIN FORM -->
+
+        <div class="space-y-5">
+
+            <div>
+
+                <label
+                    class="text-white/60 text-xs mb-2 block uppercase tracking-wider"
+                >
+                    Your Name
+                </label>
+
+                <input
+                    type="text"
+                    id="loginName"
+                    class="login-input"
+                    placeholder="Enter your name..."
+                    autocomplete="name"
+                >
+
+            </div>
+
+            <div>
+
+                <label
+                    class="text-white/60 text-xs mb-2 block uppercase tracking-wider"
+                >
+                    Password
+                </label>
+
+                <input
+                    type="password"
+                    id="loginPass"
+                    class="login-input"
+                    placeholder="Enter any password..."
+                >
+
+            </div>
+
+            <p class="text-white/25 text-xs text-center">
+                Enter any name & password to continue
+            </p>
+
+            <button
+                class="login-btn"
+                onclick="handleLogin()"
+            >
+                <span id="loginBtnText">
+                    Sign In
+                </span>
+            </button>
+
+            <div
+                id="loginError"
+                class="error-msg"
+            ></div>
+
+        </div>
+
+        <div class="ornament mt-8">
+            <span class="ornament-icon">✦</span>
+        </div>
+
+        <p class="text-white/20 text-xs text-center">
+            Pakistan Independence Day 🇵🇰
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- ==================================================
+     MAIN PAGE
+================================================== -->
+
+<div
+    id="mainPage"
+    style="display:none;"
+    class="bg-main stars"
+>
+
+    <!-- NAVBAR -->
+
+    <nav
+        class="topnav fixed top-0 left-0 right-0 z-50 px-4 md:px-8 py-3"
+    >
+
+        <div
+            class="max-w-4xl mx-auto flex items-center justify-between"
+        >
+
+            <div class="flex items-center gap-3">
+
+                <div style="font-size:32px;">
+                    🇵🇰
+                </div>
+
+                <div>
+
+                    <h2 class="text-white font-bold text-sm">
+                        Independence Day
+                    </h2>
+
+                    <p class="text-pk-gold text-xs">
+                        14 August 1947
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="flex items-center gap-4">
+
+                <span
+                    id="welcomeUser"
+                    class="text-white/50 text-xs hidden md:block"
+                ></span>
+
+                <button
+                    onclick="handleLogout()"
+                    style="
+                        background:none;
+                        border:none;
+                        color:rgba(255,255,255,.5);
+                        cursor:pointer;
+                    "
+                >
+                    🚪 Sign Out
+                </button>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- CONTENT -->
+
+    <div
+        class="max-w-3xl mx-auto px-4 pt-28 pb-24"
+    >
+
+        <!-- HERO -->
+
+        <div
+            class="text-center mb-12"
+            style="animation:slideUp .8s ease;"
+        >
+
+            <div
+                class="inline-flex items-center gap-2 px-5 py-2 rounded-full mb-6"
+                style="
+                    background:rgba(212,175,55,.1);
+                    border:1px solid rgba(212,175,55,.2);
+                "
+            >
+
+                <span class="text-pk-gold text-sm font-semibold">
+                    🇵🇰 Independence Day of Pakistan
+                </span>
+
+            </div>
+
+            <h1
+                class="text-5xl md:text-7xl font-extrabold text-white mb-2 font-playfair"
+            >
+                Pakistan
+            </h1>
+
+            <h1
+                class="shimmer-text text-5xl md:text-7xl font-extrabold mb-5 font-playfair"
+            >
+                Zindabad
+            </h1>
+
+            <div class="gold-line mb-5"></div>
+
+            <p
+                class="text-white/40 text-sm tracking-widest uppercase"
+            >
+                The day a nation was born
+            </p>
+
+        </div>
+
+
+        <!-- INFORMATION CARD -->
+
+        <div
+            class="glass-card p-7 md:p-11 mb-8"
+            style="animation:slideUp .9s ease .1s both;"
+        >
+
+            <!-- SECTION 1 -->
+
+            <div class="flex items-center gap-3 mb-5">
+
+                <div
+                    class="w-10 h-10 rounded-xl flex items-center justify-center"
+                    style="
+                        background:rgba(212,175,55,.15);
+                        border:1px solid rgba(212,175,55,.2);
+                    "
+                >
+                    🏛️
+                </div>
+
+                <h2 class="text-white font-bold text-xl">
+                    The Birth of Pakistan
+                </h2>
+
+            </div>
+
+            <p class="text-white/75 text-[16px] leading-[1.9]">
+
+                On
+                <strong class="text-pk-lightgold">
+                    14th August 1947
+                </strong>,
+                Pakistan became an independent country.
+
+                This historic day is remembered every year
+                as Independence Day.
+
+                The creation of Pakistan was the result of
+                a long political struggle and the efforts
+                of many people.
+
+            </p>
+
+            <div class="ornament">
+                <span class="ornament-icon">✦</span>
+            </div>
+
+
+            <!-- SECTION 2 -->
+
+            <div class="flex items-center gap-3 mb-5">
+
+                <div
+                    class="w-10 h-10 rounded-xl flex items-center justify-center"
+                    style="
+                        background:rgba(212,175,55,.15);
+                        border:1px solid rgba(212,175,55,.2);
+                    "
+                >
+                    🕌
+                </div>
+
+                <h2 class="text-white font-bold text-xl">
+                    Quaid-e-Azam Muhammad Ali Jinnah
+                </h2>
+
+            </div>
+
+            <p class="text-white/75 text-[16px] leading-[1.9]">
+
+                Quaid-e-Azam
+                <strong class="text-pk-lightgold">
+                    Muhammad Ali Jinnah
+                </strong>
+                played a central role in the Pakistan Movement.
+
+                His leadership and political struggle helped
+                guide the movement for a separate homeland
+                for Muslims of the Indian subcontinent.
+
+            </p>
+
+            <div class="ornament">
+                <span class="ornament-icon">✦</span>
+            </div>
+
+
+            <!-- SECTION 3 -->
+
+            <div class="flex items-center gap-3 mb-5">
+
+                <div
+                    class="w-10 h-10 rounded-xl flex items-center justify-center"
+                    style="
+                        background:rgba(212,175,55,.15);
+                        border:1px solid rgba(212,175,55,.2);
+                    "
+                >
+                    🕊️
+                </div>
+
+                <h2 class="text-white font-bold text-xl">
+                    Independence & Sacrifice
+                </h2>
+
+            </div>
+
+            <p class="text-white/75 text-[16px] leading-[1.9]">
+
+                The independence of Pakistan came after years
+                of political struggle.
+
+                The Partition of 1947 also caused a huge
+                movement of people and immense hardship.
+
+                Independence Day is therefore a time to remember
+                the history, sacrifices and hopes connected
+                with the creation of Pakistan.
+
+            </p>
+
+            <div class="ornament">
+                <span class="ornament-icon">✦</span>
+            </div>
+
+
+            <!-- QUOTE -->
+
+            <div
+                class="rounded-2xl p-6 md:p-8 mt-2"
+                style="
+                    background:
+                    linear-gradient(
+                        135deg,
+                        rgba(212,175,55,.08),
+                        rgba(212,175,55,.02)
+                    );
+
+                    border:
+                    1px solid
+                    rgba(212,175,55,.15);
+                "
+            >
+
+                <div class="text-center mb-4">
+
+                    <div
+                        class="w-12 h-12 rounded-full mx-auto flex items-center justify-center"
+                        style="
+                            background:
+                            rgba(212,175,55,.15);
+                        "
+                    >
+                        💬
+                    </div>
+
+                </div>
+
+                <p
+                    class="text-pk-lightgold text-lg md:text-xl font-bold text-center leading-[1.9] mb-4 font-playfair italic"
+                >
+                    “You are free to go to your temples,
+                    you are free to go to your mosques
+                    or to any other place of worship.”
+                </p>
+
+                <div class="text-center">
+
+                    <p class="text-white/70 font-semibold text-sm">
+                        — Quaid-e-Azam Muhammad Ali Jinnah
+                    </p>
+
+                    <p class="text-white/30 text-xs mt-1">
+                        11 August 1947
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- BADGES -->
+
+        <div
+            class="flex flex-wrap justify-center gap-3 mb-14"
+        >
+
+            <div class="badge text-white/50 text-sm">
+                📅 14 August 1947
+            </div>
+
+            <div class="badge text-white/50 text-sm">
+                🇵🇰 Pakistan
+            </div>
+
+            <div class="badge text-white/50 text-sm">
+                🌙 Crescent & Star
+            </div>
+
+            <div class="badge text-white/50 text-sm">
+                🕌 Quaid-e-Azam
+            </div>
+
+        </div>
+
+
+        <!-- ==================================================
+             VIDEO SECTION
+        ================================================== -->
+
+        <div
+            class="text-center mb-6"
+            style="animation:slideUp .9s ease .3s both;"
+        >
+
+            <div
+                class="inline-flex items-center gap-2 px-5 py-2 rounded-full mb-4"
+                style="
+                    background:rgba(212,175,55,.08);
+                    border:1px solid rgba(212,175,55,.15);
+                "
+            >
+
+                <span class="text-pk-gold text-sm font-medium">
+                    🎥 Independence Day Video
+                </span>
+
+            </div>
+
+            <h2
+                class="text-white font-bold text-2xl md:text-3xl mb-2 font-playfair"
+            >
+                Pakistan Independence Day Video 🇵🇰
+            </h2>
+
+            <p class="text-white/40 text-sm">
+                Click below to watch or download the video
+            </p>
+
+        </div>
+
+
+        <!-- VIDEO BUTTON -->
+
+        <div
+            class="text-center mb-4"
+            id="videoBtnWrap"
+        >
+
+            <div class="video-btn-wrap">
+
+                <div class="video-btn-ring"></div>
+
+                <div class="video-btn-ring2"></div>
+
+                <button
+                    class="video-icon-btn"
+                    id="videoBtn"
+                    onclick="playVideo()"
+                >
+
+                    <span
+                        style="
+                            font-size:45px;
+                            margin-left:5px;
+                        "
+                    >
+                        ▶
+                    </span>
+
+                </button>
+
+            </div>
+
+            <p
+                class="text-pk-gold/70 text-sm font-semibold mt-5"
+            >
+                👆 Click to Open Video
+            </p>
+
+        </div>
+
+
+        <!-- ==================================================
+             VIDEO PLAYER
+        ================================================== -->
+
+        <div
+            class="video-wrapper"
+            id="videoWrapper"
+        >
+
+            <div class="video-box">
+
+                <!--
+                    IMPORTANT:
+
+                    Put your video in the same folder
+                    as this HTML file.
+
+                    Folder:
+
+                    project/
+                    ├── index.html
+                    └── video.mp4
+                -->
+
+                <video
+                    id="myVideo"
+                    class="real-video"
+                    controls
+                    preload="metadata"
+                    playsinline
+                >
+
+                    <source
+                        src="video.mp4"
+                        type="video/mp4"
+                    >
+
+                    Your browser does not support video playback.
+
+                </video>
+
+
+                <div class="text-center p-5">
+
+                    <h3
+                        class="text-pk-lightgold text-2xl font-bold font-playfair"
+                    >
+                        Pakistan Independence Day Video 🇵🇰
+                    </h3>
+
+                    <p class="text-white/60 mt-2">
+                        14 August Special Video
+                    </p>
+
+
+                    <!-- DOWNLOAD -->
+
+                    <a
+                        href="video.mp4"
+                        download="Pakistan-Independence-Day-Video.mp4"
+                        class="video-action-btn watch-video-btn"
+                    >
+                        ⬇ Download Video
+                    </a>
+
+
+                    <!-- PINTEREST -->
+
+                    <a
+                        href="https://pin.it/60wIYQPU1"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="video-action-btn pinterest-btn"
+                    >
+                        📌 Open Pinterest
+                    </a>
+
+
+                    <p
+                        class="text-white/30 text-xs mt-4"
+                    >
+                        🇵🇰 Pakistan Zindabad
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- CLOSE -->
+
+            <div class="text-center mt-5">
+
+                <button
+                    class="close-vbtn"
+                    onclick="stopVideo()"
+                >
+                    ✕ Close Video
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- ==================================================
+             FOOTER
+        ================================================== -->
+
+        <div
+            class="text-center mt-20"
+        >
+
+            <div class="ornament mb-6">
+
+                <span class="ornament-icon">
+                    ✦
+                </span>
+
+            </div>
+
+            <div
+                style="
+                    font-size:50px;
+                    margin-bottom:10px;
+                    opacity:.6;
+                "
+            >
+                🇵🇰
+            </div>
+
+            <h3
+                class="text-white/50 font-bold text-lg mb-1 font-playfair"
+            >
+                Pakistan Zindabad! 🇵🇰
+            </h3>
+
+            <p class="text-white/20 text-xs">
+                14 August — Happy Independence Day ❤️
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ==================================================
+     JAVASCRIPT
+================================================== -->
+
+<script>
+
+/* ==================================================
+   PARTICLES
+================================================== */
+
+(function () {
+
+    const container =
+        document.getElementById("particles");
+
+    for (let i = 0; i < 35; i++) {
+
+        const particle =
+            document.createElement("div");
+
+        particle.className =
+            "particle";
+
+        const size =
+            Math.random() * 3 + 1.5;
+
+        const colors = [
+            "rgba(255,255,255,.25)",
+            "rgba(212,175,55,.25)",
+            "rgba(255,255,255,.1)",
+            "rgba(232,200,74,.15)"
+        ];
+
+        particle.style.width =
+            size + "px";
+
+        particle.style.height =
+            size + "px";
+
+        particle.style.background =
+            colors[
+                Math.floor(
+                    Math.random() *
+                    colors.length
+                )
+            ];
+
+        particle.style.left =
+            Math.random() * 100 + "%";
+
+        particle.style.bottom =
+            "-10px";
+
+        particle.style.animationDuration =
+            Math.random() * 10 + 7 + "s";
+
+        particle.style.animationDelay =
+            Math.random() * 6 + "s";
+
+        container.appendChild(
+            particle
+        );
+    }
+
+})();
+
+
+/* ==================================================
+   LOGIN
+================================================== */
+
+function handleLogin() {
+
+    const name =
+        document
+        .getElementById("loginName")
+        .value
+        .trim();
+
+    const password =
+        document
+        .getElementById("loginPass")
+        .value
+        .trim();
+
+    const error =
+        document
+        .getElementById("loginError");
+
+    const buttonText =
+        document
+        .getElementById("loginBtnText");
+
+
+    if (!name || !password) {
+
+        error.textContent =
+            "Please enter both name and password.";
+
+        error.classList.add("show");
+
+        return;
+    }
+
+
+    error.classList.remove("show");
+
+    buttonText.textContent =
+        "Signing in...";
+
+
+    setTimeout(function () {
+
+        document
+            .getElementById("loginPage")
+            .style.display = "none";
+
+        document
+            .getElementById("mainPage")
+            .style.display = "block";
+
+        document
+            .getElementById("welcomeUser")
+            .textContent =
+            "Welcome, " + name;
+
+        window.scrollTo(
+            0,
+            0
+        );
+
+        createConfetti();
+
+    }, 800);
+
+}
+
+
+/* ==================================================
+   ENTER KEY
+================================================== */
+
+document.addEventListener(
+    "keypress",
+    function (event) {
+
+        if (
+            event.key === "Enter" &&
+            document
+                .getElementById("loginPage")
+                .style.display !== "none"
+        ) {
+
+            handleLogin();
+
+        }
+
+    }
+);
+
+
+/* ==================================================
+   CONFETTI
+================================================== */
+
+function createConfetti() {
+
+    const colors = [
+        "#006233",
+        "#D4AF37",
+        "#FFFFFF",
+        "#008040",
+        "#B8960C",
+        "#E8C84A"
+    ];
+
+    for (let i = 0; i < 100; i++) {
+
+        const confetti =
+            document.createElement("div");
+
+        confetti.className =
+            "confetti";
+
+        const size =
+            Math.random() * 10 + 4;
+
+        confetti.style.left =
+            Math.random() * 100 + "%";
+
+        confetti.style.width =
+            size + "px";
+
+        confetti.style.height =
+            size + "px";
+
+        confetti.style.background =
+            colors[
+                Math.floor(
+                    Math.random() *
+                    colors.length
+                )
+            ];
+
+        confetti.style.borderRadius =
+            Math.random() > .5
+                ? "50%"
+                : "2px";
+
+        confetti.style.animationDuration =
+            Math.random() * 3 + 2.5 + "s";
+
+        confetti.style.animationDelay =
+            Math.random() * 2 + "s";
+
+        document.body.appendChild(
+            confetti
+        );
+
+        setTimeout(
+            function () {
+                confetti.remove();
+            },
+            6000
+        );
+
+    }
+
+}
+
+
+/* ==================================================
+   PLAY VIDEO
+================================================== */
+
+function playVideo() {
+
+    const wrapper =
+        document.getElementById(
+            "videoWrapper"
+        );
+
+    const button =
+        document.getElementById(
+            "videoBtn"
+        );
+
+    const video =
+        document.getElementById(
+            "myVideo"
+        );
+
+
+    wrapper.classList.add(
+        "show"
+    );
+
+    button.classList.add(
+        "hide"
+    );
+
+
+    setTimeout(
+        function () {
+
+            wrapper.scrollIntoView({
+                behavior: "smooth",
+                block: "center"
+            });
+
+        },
+        300
+    );
+
+
+    /*
+       Video will NOT be forced to autoplay.
+       User can press play from video controls.
+    */
+
+}
+
+
+/* ==================================================
+   CLOSE VIDEO
+================================================== */
+
+function stopVideo() {
+
+    const wrapper =
+        document.getElementById(
+            "videoWrapper"
+        );
+
+    const button =
+        document.getElementById(
+            "videoBtn"
+        );
+
+    const video =
+        document.getElementById(
+            "myVideo"
+        );
+
+
+    if (video) {
+
+        video.pause();
+
+        video.currentTime = 0;
+
+    }
+
+
+    wrapper.classList.remove(
+        "show"
+    );
+
+    button.classList.remove(
+        "hide"
+    );
+
+}
+
+
+/* ==================================================
+   LOGOUT
+================================================== */
+
+function handleLogout() {
+
+    stopVideo();
+
+
+    document
+        .getElementById("mainPage")
+        .style.display = "none";
+
+
+    document
+        .getElementById("loginPage")
+        .style.display = "flex";
+
+
+    document
+        .getElementById("loginName")
+        .value = "";
+
+
+    document
+        .getElementById("loginPass")
+        .value = "";
+
+
+    document
+        .getElementById("loginBtnText")
+        .textContent =
+        "Sign In";
+
+
+    document
+        .getElementById("loginError")
+        .classList.remove("show");
+
+
+    window.scrollTo(
+        0,
+        0
+    );
+
+}
+
+</script>
+
+</body>
+</html>
